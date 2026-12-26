@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c5ebff"/><stop offset=".65" stop-color="#f1fbff"/></linearGradient>
+ <linearGradient id="land" x2=".4" y2="1"><stop stop-color="#9de875"/><stop offset="1" stop-color="#19af74"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#95edff"/><stop offset="1" stop-color="#399bf8"/></linearGradient>
+ <g id="tree"><path d="M0 0Q-15 0 -9 -24Q0 -64 9 -24Q16 0 0 0" fill="#159469"/><path d="M0 0Q-15 0 -9 -24Q-5 -41 0 -43" fill="#48c777"/><path d="M0 5V-24" stroke="#137861" stroke-width="2"/></g>
+ <path id="cloud" d="M0 0Q0 -9 11 -8Q20 -29 35 -11Q46 -15 50 -6Q62 -7 64 0" fill="white"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h400v130H0z"/>
+<circle cx="278" cy="45" r="23" fill="#fff" opacity=".45"/><circle cx="278" cy="45" r="17" fill="#ffda69"/>
+<use href="#cloud" x="24" y="36"/><use href="#cloud" transform="translate(315 29) scale(.74)"/><use href="#cloud" transform="translate(171 49) scale(.47)"/>
+<path fill="#a6d9ed" d="M0 62Q52 27 105 65L139 45Q149 37 161 46L208 67L250 47Q262 41 277 52L304 63Q366 24 400 43V96H0"/>
+<path fill="#72c7bc" d="M0 47Q48 45 119 74Q170 50 207 67Q276 80 315 56Q369 30 400 55V86H0"/>
+<path fill="#b9ea78" d="M0 75Q91 54 190 74Q320 65 400 54V130H0"/>
+<g fill="#fff" stroke="#80b6ce" stroke-linejoin="round"><path d="M119 74L125 26L128 74Z"/><path d="M125 26L120 21L86 29L119 26ZM125 26L125 20L143 0L130 23ZM125 26L131 29L139 56L125 32Z"/><circle cx="125" cy="26" r="3"/><path d="M153 76L157 43L159 76ZM157 43L133 39L154 39ZM157 43L174 27L162 42ZM157 43L161 64L155 47Z"/></g>
+<use href="#tree" transform="translate(48 78) scale(.8)"/><use href="#tree" transform="translate(64 80) scale(1.2)"/><use href="#tree" transform="translate(81 83) scale(.66)"/>
+<path fill="url(#land)" d="M0 62Q120 76 196 83Q300 76 400 62V130H0"/>
+<path fill="#d3f57f" d="M0 78Q63 76 164 88Q59 80 0 86M0 99Q55 83 151 91Q67 88 0 115M43 130Q76 100 149 94Q98 103 81 130M400 70L251 84L400 76M400 94L258 85L400 84M400 119L264 89L400 105"/>
+<path fill="url(#water)" stroke="#defdf6" stroke-width="2" d="M190 74C383 82 100 90 240 98Q347 107 334 136H111C96 99 273 121 179 98C117 82 293 82 190 74"/>
+<path stroke="#c6f7ff" stroke-width="2" stroke-linecap="round" d="M186 118h33m14-8h18m-48-17h13m50 31h28"/>
+<use href="#tree" transform="translate(338 88) scale(1.3)"/><use href="#tree" transform="translate(362 92) scale(.87)"/>
+<path fill="#088267" d="M0 90Q20 84 30 109Q48 94 69 122Q88 110 103 130H0M400 85Q379 77 369 106Q344 92 331 118Q308 109 299 130H400"/>
+<path fill="#13ab70" d="M0 105Q21 101 28 123Q45 110 62 130H0M400 105Q378 96 363 123Q346 113 330 130H400"/>
+</svg>
